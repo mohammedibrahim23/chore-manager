@@ -1,0 +1,9 @@
+# Minimal Supabase CLI config. Run `supabase link --project-ref <ref>` before deploying.
+project_id = "roommate-chore-manager"
+
+[functions.send-reminders]
+# Called by pg_cron with a shared secret (x-cron-secret), not a user JWT.
+verify_jwt = false
+
+[functions.send-test-push]
+verify_jwt = true

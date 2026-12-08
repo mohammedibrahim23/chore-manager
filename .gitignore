@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+.vercel
+.DS_Store
+supabase/.temp
+supabase/.branches
+.env*.local
